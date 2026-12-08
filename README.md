@@ -1,5 +1,7 @@
 # Skills
 
+[![skills.sh](https://skills.sh/b/mush-huda/skills)](https://skills.sh/mush-huda/skills)
+
 A small collection of agent skills for Cursor. Each skill is a folder with a `SKILL.md` file that tells the agent how to handle a specific kind of task.
 
 ## Skills
