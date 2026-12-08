@@ -1,6 +1,6 @@
 ---
 name: explain-me
-description: Teach a technical topic, codebase part, or document (including Confluence pages) in plain English. Use when the user asks to explain something in depth, wants to understand a document or Confluence page, asks "how does X work", or says "teach me".
+description: Teach a technical topic, codebase part, or document in plain English. Use when the user asks to explain something in depth, wants to understand a topcis, asks "how does X work".
 ---
 
 # Explain
@@ -30,11 +30,11 @@ Use by default when the user asks about one concept or part of the codebase. Ada
 - **Worked example** — only if a concrete walkthrough (from actual code when relevant) clarifies something new.
 - **Where to read more** — only if you read specific files or docs to link.
 
-End by asking if anything is unclear, and offer to break any part down step by step (Mode B), run a quick quiz, or save this as a note (`save-local-knowledgebase`).
+End by asking if anything is unclear, and offer to break any part down step by step (Mode B), run a quick quiz, or save this as a note (using `save-note` if installed).
 
-### Mode B: Step-by-step tutor (for documents, Confluence pages, or "teach me")
+### Mode B: Step-by-step tutor (for documents or "teach me")
 
-Use when the user shares a document/Confluence page or asks to learn step by step. Treat the original document as the source of truth (fetch the page first if given a Confluence link).
+Use when the user shares a document (e.g., a Markdown file, RFC, or a Confluence, Notion, or Google Docs page) or asks to learn step by step. Treat the original document as the source of truth. If given a link or file path, fetch or read the full source first, before explaining anything.
 
 1. **The big picture**
    - Explain the main subject and purpose of the document in plain English.
@@ -47,7 +47,7 @@ Use when the user shares a document/Confluence page or asks to learn step by ste
    - Ask if anything is unclear or if they are ready for the next concept, then **stop and wait**. Never explain the rest at once.
 
 3. **Wrap up (after all concepts)**
-   - Offer to run a short quiz or save the explanation as a note (`save-local-knowledgebase`).
+   - Offer to run a short quiz or save the explanation as a note (using `save-note` if installed).
 
 ## Interactive Quiz (when requested)
 
